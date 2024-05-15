@@ -1,87 +1,88 @@
 ## SQL Naming Conventions
 
-1. **Consistency:**
-   - Apply naming conventions consistently across all database objects, including tables, columns, primary and foreign keys, stored procedures, functions, and views.
+### Consistency:
+  > Apply naming conventions consistently across all database objects, including tables, columns, primary and foreign keys, stored procedures, functions, and views.
 
-   ### Example:
+   **Example**:
+
    - `employee`
    - `employee_id`
    - `department`
    - `calculate_salary_bonus`
    - `employee_view`
 
-2. **Start with a Letter:**
-   - Names should always begin with a letter, not a number or special character.
+### Start with a Letter:
+   > Names should always begin with a letter, not a number or special character.
 
-   ### Example:
+  **Example**:
    - `customer`
    - `customer_id`
    - `order`
    - `order_date`
 
-3. **No Underscore at the End:**
-   - Avoid ending names with an underscore for improved readability.
+### No Underscore at the End:
+  > Avoid ending names with an underscore for improved readability.
 
-   ### Example:
+ ** Example**:
    - `product`
    - `product_id`
    - `product_name`
 
-4. **Alphanumeric Characters Only:**
-   - Limit names to letters, numbers, and underscores. Avoid special characters or spaces.
+### Alphanumeric Characters Only:
+  > Limit names to letters, numbers, and underscores. Avoid special characters or spaces.
 
-   ### Example:
+   **Example**:
    - `product_category`
    - `product_price`
    - `order_quantity`
 
-5. **Lowercase for Column and Table Names:**
-   - Use lowercase letters for column and table names.
-   - Separate words with underscores for better readability.
+### Lowercase for Column and Table Names:
+   
+   > Use lowercase letters for column and table names.
+   > Separate words with underscores for better readability.
 
-   ### Example:
+   **Example**:
    - `employee`
    - `employee_id`
    - `first_name`
    - `last_name`
 
-6. **Avoid Multiple Consecutive Underscores:**
-   - Minimize the use of consecutive underscores to enhance readability.
+### Avoid Multiple Consecutive Underscores:
+   > Minimize the use of consecutive underscores to enhance readability.
 
-   ### Example:
+   **Example**:
    - `employee`
    - `employee_id`
    - `department`
    - `department_id`
 
-7. **Use Singular Nouns for Table Names:**
-   - Table names should use singular nouns to represent individual entities.
+### Use Singular Nouns for Table Names:
+   > Table names should use singular nouns to represent individual entities.
 
-   ### Example:
+   **Example**:
    - `employee`
    - `employee_id`
    - `department`
    - `department_id`
 
-8. **Be Descriptive:**
-   - Choose descriptive and meaningful names that accurately reflect the purpose or content of the database object.
+### Be Descriptive:
+   > Choose descriptive and meaningful names that accurately reflect the purpose or content of the database object.
 
-   ### Example:
+   **Example**:
    - `order_status`
    - `customer_address`
    - `product_category`
 
-9. **Abbreviate Thoughtfully:**
-   - If abbreviations are necessary, use commonly accepted abbreviations that are easily understandable.
+### Abbreviate Thoughtfully:
+   > If abbreviations are necessary, use commonly accepted abbreviations that are easily understandable.
 
-   ### Example:
+   **Example**:
    - `qty` for quantity
    - `addr` for address
 
-10. **Avoid Reserved Words:**
-    - Avoid using SQL reserved words as names for tables, columns, or other objects.
+### Avoid Reserved Words:
+   > Avoid using SQL reserved words as names for tables, columns, or other objects.
 
-   ### Example:
+   **Example**:
    - Avoid using `SELECT`, `INSERT`, `UPDATE`, etc. as table or column names.
-
 
