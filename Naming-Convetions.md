@@ -58,7 +58,7 @@
 
 - `java`
 - `lang`
-- `com.javatpoint`
+- `com.example`
 
 ## Constant Names Convention
 
