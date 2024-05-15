@@ -4,7 +4,7 @@
 2. **Use Nouns:** Use nouns to represent entities or objects within the system.
 3. **Avoid Acronyms:** Avoid using acronyms; opt for descriptive words instead.
 
-### Example:
+**Example**:
 
 - `Color`
 - `Button`
@@ -16,7 +16,7 @@
 2. **Use Adjectives:** Use adjectives to describe the behavior or purpose of the interface.
 3. **Avoid Acronyms:** Avoid using acronyms; opt for descriptive words instead.
 
-### Example:
+**Example**:
 
 - `Runnable`
 - `Remote`
@@ -28,7 +28,7 @@
 2. **Use Verbs:** Method names should use verbs to describe actions.
 3. **Camel Case:** If a method name consists of multiple words, use camel case.
 
-### Example:
+**Example**:
 
 - `main()`
 - `print()`
@@ -42,7 +42,7 @@
 3. **Camel Case:** If a variable name consists of multiple words, use camel case.
 4. **Avoid One-Character Variables:** Avoid using one-character variable names like x, y, z.
 
-### Example:
+**Example**:
 
 - `id`
 - `name`
@@ -54,7 +54,7 @@
 1. **Use Lowercase Letters:** Package names should use lowercase letters.
 2. **Separate by Dots:** If a package name consists of multiple words, separate them by dots.
 
-### Example:
+ **Example**:
 
 - `java`
 - `lang`
@@ -66,7 +66,7 @@
 2. **Use Underscores:** If a constant name consists of multiple words, use underscores.
 3. **Avoid Starting with Digits:** Constant names should not start with digits.
 
-### Example:
+ **Example**:
 
 - `RED`
 - `YELLOW`
