@@ -1,5 +1,3 @@
-## SQL Names Conventions
-
 ### Consistency:
 > Apply naming conventions consistently across all database objects, including tables, columns, primary and foreign keys, stored procedures, functions, and views.
 
