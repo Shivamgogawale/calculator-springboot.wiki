@@ -1,7 +1,7 @@
 ## SQL Naming Conventions
 
 ### Consistency:
-  > Apply naming conventions consistently across all database objects, including tables, columns, primary and foreign keys, stored procedures, functions, and views.
+> Apply naming conventions consistently across all database objects, including tables, columns, primary and foreign keys, stored procedures, functions, and views.
 
    **Example**:
 
@@ -12,7 +12,7 @@
    - `employee_view`
 
 ### Start with a Letter:
-   > Names should always begin with a letter, not a number or special character.
+> Names should always begin with a letter, not a number or special character.
 
   **Example**:
    - `customer`
@@ -21,7 +21,7 @@
    - `order_date`
 
 ### No Underscore at the End:
-  > Avoid ending names with an underscore for improved readability.
+> Avoid ending names with an underscore for improved readability.
 
  ** Example**:
    - `product`
